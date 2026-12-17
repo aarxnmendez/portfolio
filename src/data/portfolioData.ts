@@ -235,14 +235,16 @@ export const portfolioContent: Record<Lang, PortfolioContent> = {
           client: 'Proyecto personal',
           title: 'DSAVision - Visualizador de Estructuras de Datos & Algoritmos',
           description:
-            'Herramienta web interactiva para visualizar estructuras de datos y algoritmos en tiempo real. Construida para facilitar la comprensión visual de conceptos complejos con renderizado reactivo y buen rendimiento en el cliente.',
+            'Aplicación web para aprender estructuras de datos y algoritmos viéndolos funcionar. Cada lección interactiva muestra el algoritmo paso a paso, lo explica y señala la línea de código que se está ejecutando, en español e inglés.',
           highlight:
-            'Visualización interactiva en tiempo real con foco en rendimiento en el cliente.',
+            'Lecciones interactivas paso a paso, con código sincronizado en Python, JavaScript, Java y C.',
           tags: ['React', 'TypeScript', 'Tailwind CSS'],
           landingUrl: 'https://dsavision.dev',
           appUrl: 'https://dsavision.dev',
-          imageAlt: 'Captura de pantalla de DSAVision, visualizador de estructuras de datos y algoritmos',
+          imageAlt:
+            'Portada de DSAVision: un grafo, unas barras ordenándose y código en Python, junto al lema «Learn algorithms by watching them run»',
           demoUrl: 'https://dsavision.dev',
+          githubUrl: 'https://github.com/aarxnmendez/dsa-vision',
         },
       ],
       codeGithub: '[ REPO GITHUB ]',
@@ -412,14 +414,16 @@ export const portfolioContent: Record<Lang, PortfolioContent> = {
           client: 'Personal project',
           title: 'DSAVision - Interactive DSA Visualizer',
           description:
-            'Interactive web tool built to visualize data structures and algorithms in real time. Focused on performance, smooth animations, and clear visual explanations of complex concepts.',
+            'Web app for learning data structures and algorithms by watching them run. Each interactive lesson shows the algorithm step by step, explains it, and highlights the line of code being executed, in English and Spanish.',
           highlight:
-            'Real-time interactive visualization with a strong client-side performance focus.',
+            'Step-by-step interactive lessons with synchronized code in Python, JavaScript, Java, and C.',
           tags: ['React', 'TypeScript', 'Tailwind CSS'],
           landingUrl: 'https://dsavision.dev',
           appUrl: 'https://dsavision.dev',
-          imageAlt: 'Screenshot of DSAVision, interactive data structures and algorithms visualizer',
+          imageAlt:
+            'DSAVision cover: a graph, bars being sorted, and Python code next to the tagline “Learn algorithms by watching them run”',
           demoUrl: 'https://dsavision.dev',
+          githubUrl: 'https://github.com/aarxnmendez/dsa-vision',
         },
       ],
       codeGithub: '[ GITHUB REPO ]',
