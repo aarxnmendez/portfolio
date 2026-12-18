@@ -239,11 +239,11 @@ export const portfolioContent: Record<Lang, PortfolioContent> = {
           highlight:
             'Lecciones interactivas paso a paso, con código sincronizado en Python, JavaScript, Java y C.',
           tags: ['React', 'TypeScript', 'Tailwind CSS'],
-          landingUrl: 'https://dsavision.dev',
-          appUrl: 'https://dsavision.dev',
+          landingUrl: 'https://www.dsavision.dev/es',
+          appUrl: 'https://www.dsavision.dev/es',
           imageAlt:
             'Portada de DSAVision: un grafo, unas barras ordenándose y código en Python, junto al lema «Learn algorithms by watching them run»',
-          demoUrl: 'https://dsavision.dev',
+          demoUrl: 'https://www.dsavision.dev/es',
           githubUrl: 'https://github.com/aarxnmendez/dsa-vision',
         },
       ],
