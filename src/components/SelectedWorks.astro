@@ -19,7 +19,7 @@ const projectImageQuality = 85;
   <div class="flex flex-col gap-6">
     {
       t.projects.map((project) => {
-        const projectImage = getProjectImage(project.id);
+        const projectImage = getProjectImage(project.id, lang);
 
         return (
           <article class="lead-story group w-full border border-black grid grid-cols-1 md:grid-cols-2">

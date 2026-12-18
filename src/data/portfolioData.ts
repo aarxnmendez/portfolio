@@ -242,7 +242,7 @@ export const portfolioContent: Record<Lang, PortfolioContent> = {
           landingUrl: 'https://www.dsavision.dev/es',
           appUrl: 'https://www.dsavision.dev/es',
           imageAlt:
-            'Portada de DSAVision: un grafo, unas barras ordenándose y código en Python, junto al lema «Learn algorithms by watching them run»',
+            'Portada de DSAVision: un grafo, unas barras ordenándose y código en Python, junto al lema «Aprende algoritmos viéndolos funcionar»',
           demoUrl: 'https://www.dsavision.dev/es',
           githubUrl: 'https://github.com/aarxnmendez/dsa-vision',
         },
